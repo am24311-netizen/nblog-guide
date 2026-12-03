@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.2.33",
-  "download_url": "https://github.com/am24311-netizen/nblog-guide/releases/download/v1.2.33/NaverAutomation_v1.2.33_update_20261202.zip",
-  "sha256": "c9089fb0fdca2d13ecac3e01db604491fb267249f345b05c7f643bfa6b36d50e",
+  "latest_version": "1.2.34",
+  "download_url": "https://github.com/am24311-netizen/nblog-guide/releases/download/v1.2.34/NaverAutomation_v1.2.34_update_20261203.zip",
+  "sha256": "caaead882dbec15ad98663702ebd8bb84b6d92dce8c8795fc330e94de4b179c6",
   "required": false,
-  "release_notes": "이번 업데이트에서 바뀐 것\n\n1) AI 사진: 사진을 만들던 모델이 종료되어 사진이 0장 붙던 문제를 고쳤습니다(새 모델로 자동 전환).\n2) AI 사진: 사진 장소를 글 주제에 맞추고(집 안 주제는 집 안), 사진 속에 글씨가 들어가지 않게 했습니다.\n3) 카드: 방법·팁 카드의 '준비물' 칸 이름을 '체크할 것' · '미리 준비' 로 바꿨습니다.\n4) 카드: 카드 낱말의 한 글자 오타(예: 세계 → 세게)를 본문 철자에 맞춥니다.\n5) 카드: 본문에 없는 낱말(겨울철·실내·체크리스트 등)로 칸을 채우지 않습니다.\n6) 발행: 요약 상자 때문에 '제목·본문 불일치' 로 발행이 멈추던 문제를 고쳤습니다.",
+  "release_notes": "이번 업데이트에서 바뀐 것\n\n1) 카드: 한 칩이 다른 칩 안에 통째로 들어 있으면(예: '젖은 수건 · 수건') 짧은 쪽을 빼고 긴 쪽만 남깁니다.",
   "min_supported_version": "1.0.0"
 }
